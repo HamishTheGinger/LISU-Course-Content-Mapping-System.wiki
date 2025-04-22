@@ -1,5 +1,3 @@
-# CCM Project Requirements
-
 ### UofG staff(Visitor)
 - Login via SSO
 - View Home Page
